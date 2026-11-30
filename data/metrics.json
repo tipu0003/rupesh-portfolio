@@ -5,7 +5,7 @@
     "url": "https://scholar.google.com/citations?user=uZzLU8IAAAAJ&hl=en",
     "name": "Dr. Rupesh Kumar Tipu",
     "asOf": "2026-11-30",
-    "source": "User-supplied Google Scholar screenshot",
+    "source": "Google Scholar public profile",
     "all": {
       "citations": 1240,
       "hIndex": 23,
@@ -17,9 +17,9 @@
       "hIndex": 23,
       "i10Index": 31
     },
-    "lastAttempt": "2026-11-29T10:32:26Z",
-    "lastSuccess": "2026-11-26T10:59:16Z",
-    "status": "manual",
+    "lastAttempt": "2026-11-30T11:10:06Z",
+    "lastSuccess": "2026-11-30T11:10:06Z",
+    "status": "ok",
     "error": null
   },
   "scopus": {
