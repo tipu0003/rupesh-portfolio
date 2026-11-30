@@ -392,6 +392,14 @@ def merge_records(sources, exclusions, aliases=None):
                 row = dict(incoming, _key=key, sources=[])
                 merged.append(row)
             else:
+                # Scholar exports may omit coauthors. Keep the full publisher-deposited
+                # order if it contains every Scholar author and additional names.
+                if (row["sources"] == ["Google Scholar export"]
+                        and source_name in {"Crossref", "Crossref author search"}
+                        and doi and names
+                        and {title_key(n) for n in row["authorList"]}
+                            < {title_key(n) for n in names}):
+                    row["authorList"], row["authors"] = names, ", ".join(names)
                 for field, value in incoming.items():
                     if value and (not row[field] or (field == "type" and row[field] == "Other")):
                         row[field] = value

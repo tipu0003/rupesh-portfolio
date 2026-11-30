@@ -21,6 +21,19 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(rows[0]["authorList"], ["One Author"])
         self.assertEqual(rows[0]["sources"], ["CV", "Crossref"])
 
+    def test_scholar_export_does_not_drop_publisher_coauthors(self):
+        scholar = {"title": "Conference study", "year": 2026,
+                   "authorList": ["Vandna Batra", "Rupesh Kumar Tipu"]}
+        publisher = dict(scholar, doi="10.1234/example", type="Conference paper",
+                         authorList=["Monika", "Vandna Batra", "Rupesh Kumar Tipu"])
+        row, = p.merge_records([("Google Scholar export", [scholar]),
+                                ("Crossref author search", [publisher])],
+                               {"dois": set(), "titles": set()})
+        self.assertEqual(row["authorList"], publisher["authorList"])
+        self.assertEqual(row["authors"], ", ".join(publisher["authorList"]))
+        self.assertEqual(row["sources"], ["Google Scholar export", "Crossref author search"])
+        self.assertEqual(row["doi"], "10.1234/example")
+
     def test_crossref_ignores_wrong_person_and_peer_reviews(self):
         paper = {"type": "journal-article", "title": ["Example"], "published": {"date-parts": [[2025]]},
                  "DOI": "10.1234/e", "author": [{"family": "Tipu", "ORCID": "https://orcid.org/0000-0000-0000-0000"}]}
