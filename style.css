@@ -80,3 +80,19 @@
 /* Entry to the concrete prediction workspace. */
 .lab-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:26px;margin-top:30px;padding:24px clamp(18px,2.6vw,38px);background:#e7efff;border:1px solid #c7d8f4;border-radius:10px}.lab-entry h3{font:normal clamp(25px,2.3vw,34px)/1.2 var(--serif);letter-spacing:-.035em;margin:4px 0 7px}.lab-entry p{max-width:55em;color:var(--muted);font-size:14px}.nav-models{color:#225daf}.lab-entry .btn{white-space:nowrap}
 @media(max-width:690px){.lab-entry{grid-template-columns:1fr;gap:14px}.lab-entry .btn{justify-self:start}.mast nav{gap:6px;font-size:12px}.mast nav a{white-space:nowrap}}
+/* Animated superscript on the ML Models navigation link. */
+nav .nav-new {display:inline-block;margin-inline-start:.24em;vertical-align:super;font-size:.72em;font-weight:800;line-height:0;color:#c51524;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){
+  nav .nav-new{animation:nav-new-pulse 1.8s ease-in-out infinite}
+  @keyframes nav-new-pulse{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.12)}}
+}
+/* Interactive hero: conceptual structural visualization, not analysis output. */
+.spatial-drawing canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.spatial-drawing [hidden]{display:none!important}
+.spatial-drawing.is-live>img{display:none}
+.frame-display{position:absolute;inset:auto 0 1px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#b9dbff;font:600 9px/1.4 var(--mono);letter-spacing:.07em;pointer-events:none}
+.frame-display button{pointer-events:auto;color:#eaf5ff;border:1px solid #8dbcf36b;border-radius:3px;background:#102b53d9;font:600 10px/1.4 var(--sans);padding:5px 8px;letter-spacing:0;white-space:nowrap}
+.frame-display button:hover{background:#225daf}
+.frame-display button:focus-visible{outline:2px solid #b7e5ff;outline-offset:2px}
+.plate-head i{border-radius:50%;box-shadow:0 0 10px #9bccff}
+@media(max-width:690px){.frame-display{font-size:8px;letter-spacing:0}.frame-display button{font-size:9px;padding:3px 6px}.plate figcaption small{font-size:8px}}
