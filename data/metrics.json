@@ -17,10 +17,10 @@
       "hIndex": 24,
       "i10Index": 31
     },
-    "lastAttempt": "2026-12-03T00:37:09Z",
+    "lastAttempt": "2026-12-04T03:16:34Z",
     "lastSuccess": "2026-12-03T00:37:09Z",
-    "status": "ok",
-    "error": null
+    "status": "unavailable",
+    "error": "Google Scholar returned HTTP 403."
   },
   "scopus": {
     "documents": 76,
