@@ -1,29 +1,58 @@
 {
-  "updated": "2026-11-30",
-  "lastCrossrefSync": "2026-12-03",
-  "lastOrcidSync": "2026-12-03",
-  "lastAuthorSearchSync": "2026-12-03",
+  "updated": "2026-12-04",
+  "lastCrossrefSync": "2026-12-04",
+  "lastOrcidSync": "2026-12-04",
+  "lastAuthorSearchSync": "2026-12-04",
   "sourceStatus": {
     "ORCID": {
-      "lastAttempt": "2026-12-03",
-      "lastSuccess": "2026-12-03",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
       "status": "ok",
-      "records": 79
+      "records": 80
     },
     "Crossref": {
-      "lastAttempt": "2026-12-03",
-      "lastSuccess": "2026-12-03",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
       "status": "ok",
-      "records": 14
+      "records": 15
     },
     "Crossref author search": {
-      "lastAttempt": "2026-12-03",
-      "lastSuccess": "2026-12-03",
+      "lastAttempt": "2026-12-04",
+      "lastSuccess": "2026-12-04",
       "status": "ok",
-      "records": 57
+      "records": 58
     }
   },
   "publications": [
+    {
+      "title": "Cross-Source Prediction and Uncertainty Limits of Thermal Bond Capacity in Epoxy-Bonded CFRP–Concrete Joints",
+      "year": 2026,
+      "authorList": [
+        "Oussama Elalaoui",
+        "Tarek Salem Abdennaji",
+        "Rupesh Kumar Tipu"
+      ],
+      "authors": "Oussama Elalaoui, Tarek Salem Abdennaji, Rupesh Kumar Tipu",
+      "sourceBibtex": "",
+      "venue": "Polymers",
+      "doi": "10.3390/polym18233060",
+      "type": "Journal article",
+      "url": "https://doi.org/10.3390/polym18233060",
+      "date": "2026-12-03",
+      "issueYear": 2026,
+      "volume": "18",
+      "issue": "23",
+      "pages": "3060",
+      "articleNumber": "",
+      "publisher": "MDPI AG",
+      "isbn": "",
+      "issn": "2073-4360",
+      "sources": [
+        "Crossref",
+        "Crossref author search",
+        "ORCID"
+      ]
+    },
     {
       "title": "Explainable Machine Learning and Catalogue-Constrained Screening of Cold-Formed Steel Built-up Columns Under Axial Compression",
       "year": 2026,

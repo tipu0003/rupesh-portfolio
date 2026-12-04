@@ -1,9 +1,26 @@
 {
   "ORCID": {
-    "checked": "2026-12-03",
-    "lastAttempt": "2026-12-03",
+    "checked": "2026-12-04",
+    "lastAttempt": "2026-12-04",
     "status": "ok",
     "items": [
+      {
+        "title": "Cross-Source Prediction and Uncertainty Limits of Thermal Bond Capacity in Epoxy-Bonded CFRP–Concrete Joints",
+        "year": 2026,
+        "venue": "Polymers",
+        "authorList": [
+          "Oussama Elalaoui",
+          "Tarek Salem Abdennaji",
+          "Rupesh Kumar Tipu"
+        ],
+        "sourceBibtex": "",
+        "type": "Journal article",
+        "doi": "10.3390/polym18233060",
+        "date": "2026-12-03",
+        "putCode": 235519355,
+        "modified": 1796337757309,
+        "url": "https://orcid.org/0000-0001-8476-8364/work/235519355"
+      },
       {
         "title": "Experimental performance and explainable machine learning prediction of ambient-cured GGBS–alccofine–silica fume concrete: towards reduced dependence on heat curing",
         "year": 2026,
@@ -1484,8 +1501,8 @@
     ]
   },
   "Crossref": {
-    "checked": "2026-12-03",
-    "lastAttempt": "2026-12-03",
+    "checked": "2026-12-04",
+    "lastAttempt": "2026-12-04",
     "status": "ok",
     "items": [
       {
@@ -1801,6 +1818,27 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2364-4176"
+      },
+      {
+        "title": "Cross-Source Prediction and Uncertainty Limits of Thermal Bond Capacity in Epoxy-Bonded CFRP–Concrete Joints",
+        "year": 2026,
+        "venue": "Polymers",
+        "authorList": [
+          "Oussama Elalaoui",
+          "Tarek Salem Abdennaji",
+          "Rupesh Kumar Tipu"
+        ],
+        "type": "Journal article",
+        "doi": "10.3390/polym18233060",
+        "date": "2026-12-03",
+        "issueYear": 2026,
+        "volume": "18",
+        "issue": "23",
+        "pages": "3060",
+        "articleNumber": "",
+        "publisher": "MDPI AG",
+        "isbn": "",
+        "issn": "2073-4360"
       }
     ]
   },
@@ -3266,8 +3304,8 @@
     ]
   },
   "Crossref author search": {
-    "checked": "2026-12-03",
-    "lastAttempt": "2026-12-03",
+    "checked": "2026-12-04",
+    "lastAttempt": "2026-12-04",
     "status": "ok",
     "items": [
       {
@@ -4554,6 +4592,27 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160"
+      },
+      {
+        "title": "Cross-Source Prediction and Uncertainty Limits of Thermal Bond Capacity in Epoxy-Bonded CFRP–Concrete Joints",
+        "year": 2026,
+        "venue": "Polymers",
+        "authorList": [
+          "Oussama Elalaoui",
+          "Tarek Salem Abdennaji",
+          "Rupesh Kumar Tipu"
+        ],
+        "type": "Journal article",
+        "doi": "10.3390/polym18233060",
+        "date": "2026-12-03",
+        "issueYear": 2026,
+        "volume": "18",
+        "issue": "23",
+        "pages": "3060",
+        "articleNumber": "",
+        "publisher": "MDPI AG",
+        "isbn": "",
+        "issn": "2073-4360"
       }
     ]
   }
