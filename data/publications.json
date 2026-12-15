@@ -1,29 +1,56 @@
 {
-  "updated": "2026-12-04",
-  "lastCrossrefSync": "2026-12-14",
-  "lastOrcidSync": "2026-12-14",
-  "lastAuthorSearchSync": "2026-12-14",
+  "updated": "2026-12-15",
+  "lastCrossrefSync": "2026-12-15",
+  "lastOrcidSync": "2026-12-15",
+  "lastAuthorSearchSync": "2026-12-15",
   "sourceStatus": {
     "ORCID": {
-      "lastAttempt": "2026-12-14",
-      "lastSuccess": "2026-12-14",
+      "lastAttempt": "2026-12-15",
+      "lastSuccess": "2026-12-15",
       "status": "ok",
       "records": 80
     },
     "Crossref": {
-      "lastAttempt": "2026-12-14",
-      "lastSuccess": "2026-12-14",
+      "lastAttempt": "2026-12-15",
+      "lastSuccess": "2026-12-15",
       "status": "ok",
       "records": 15
     },
     "Crossref author search": {
-      "lastAttempt": "2026-12-14",
-      "lastSuccess": "2026-12-14",
+      "lastAttempt": "2026-12-15",
+      "lastSuccess": "2026-12-15",
       "status": "ok",
-      "records": 58
+      "records": 59
     }
   },
   "publications": [
+    {
+      "title": "AI-Powered Intuition: Machine Learning in the Quest for Enlightenment",
+      "year": 2026,
+      "authorList": [
+        "Saloni Bhushan",
+        "Surabhi Shanker",
+        "Rupesh Kumar Tipu"
+      ],
+      "authors": "Saloni Bhushan, Surabhi Shanker, Rupesh Kumar Tipu",
+      "sourceBibtex": "",
+      "venue": "The Digital Soul: Exploring the Role of AI in Spiritual Awakening",
+      "doi": "10.2174/9798898817831126010014",
+      "type": "Book chapter",
+      "url": "https://doi.org/10.2174/9798898817831126010014",
+      "date": "2026-12-09",
+      "issueYear": 2026,
+      "volume": "",
+      "issue": "",
+      "pages": "204-221",
+      "articleNumber": "",
+      "publisher": "BENTHAM SCIENCE PUBLISHERS",
+      "isbn": "9798898817831",
+      "issn": "",
+      "sources": [
+        "Crossref author search"
+      ]
+    },
     {
       "title": "Cross-Source Prediction and Uncertainty Limits of Thermal Bond Capacity in Epoxy-Bonded CFRP–Concrete Joints",
       "year": 2026,
