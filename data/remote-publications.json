@@ -1,7 +1,7 @@
 {
   "ORCID": {
-    "checked": "2026-12-14",
-    "lastAttempt": "2026-12-14",
+    "checked": "2026-12-15",
+    "lastAttempt": "2026-12-15",
     "status": "ok",
     "items": [
       {
@@ -1501,8 +1501,8 @@
     ]
   },
   "Crossref": {
-    "checked": "2026-12-14",
-    "lastAttempt": "2026-12-14",
+    "checked": "2026-12-15",
+    "lastAttempt": "2026-12-15",
     "status": "ok",
     "items": [
       {
@@ -3304,8 +3304,8 @@
     ]
   },
   "Crossref author search": {
-    "checked": "2026-12-14",
-    "lastAttempt": "2026-12-14",
+    "checked": "2026-12-15",
+    "lastAttempt": "2026-12-15",
     "status": "ok",
     "items": [
       {
@@ -4613,6 +4613,27 @@
         "publisher": "MDPI AG",
         "isbn": "",
         "issn": "2073-4360"
+      },
+      {
+        "title": "AI-Powered Intuition: Machine Learning in the Quest for Enlightenment",
+        "year": 2026,
+        "venue": "The Digital Soul: Exploring the Role of AI in Spiritual Awakening",
+        "authorList": [
+          "Saloni Bhushan",
+          "Surabhi Shanker",
+          "Rupesh Kumar Tipu"
+        ],
+        "type": "Book chapter",
+        "doi": "10.2174/9798898817831126010014",
+        "date": "2026-12-09",
+        "issueYear": 2026,
+        "volume": "",
+        "issue": "",
+        "pages": "204-221",
+        "articleNumber": "",
+        "publisher": "BENTHAM SCIENCE PUBLISHERS",
+        "isbn": "9798898817831",
+        "issn": ""
       }
     ]
   }
