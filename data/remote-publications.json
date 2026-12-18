@@ -1,7 +1,7 @@
 {
   "ORCID": {
-    "checked": "2026-12-17",
-    "lastAttempt": "2026-12-17",
+    "checked": "2026-12-18",
+    "lastAttempt": "2026-12-18",
     "status": "ok",
     "items": [
       {
@@ -1501,8 +1501,8 @@
     ]
   },
   "Crossref": {
-    "checked": "2026-12-17",
-    "lastAttempt": "2026-12-17",
+    "checked": "2026-12-18",
+    "lastAttempt": "2026-12-18",
     "status": "ok",
     "items": [
       {
@@ -1862,6 +1862,7 @@
         "type": "Journal article",
         "doi": "10.1002/suco.202400541",
         "date": "2024-09-22",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "",
@@ -1869,7 +1870,7 @@
         "publisher": "Wiley",
         "isbn": "",
         "issn": "1464-4177",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Multi-objective Optimization of the Concrete Mixture Blended with Mineral Admixture Using Machine Learning and NSGA-II Algorithms",
@@ -1883,6 +1884,7 @@
         "type": "Book chapter",
         "doi": "10.1007/978-981-19-9285-8_16",
         "date": "2023-04-08",
+        "issueYear": 2023,
         "volume": "",
         "issue": "",
         "pages": "165-174",
@@ -1890,7 +1892,7 @@
         "publisher": "Springer Nature Singapore",
         "isbn": "9789811992841",
         "issn": "2195-4356",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Optimizing brick manufacturing: integrating ceramic waste and predictive analytics for sustainable production",
@@ -1907,6 +1909,7 @@
         "type": "Journal article",
         "doi": "10.1007/s10163-025-02443-w",
         "date": "2025-12-04",
+        "issueYear": 2026,
         "volume": "28",
         "issue": "1",
         "pages": "612-636",
@@ -1914,7 +1917,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1438-4957",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "A Systematic and Critical Review of Ensemble, Hybrid, and Stacked Learning Models for Predicting the Compressive Strength of Cement-Based Mortars",
@@ -1931,6 +1934,7 @@
         "type": "Journal article",
         "doi": "10.1007/s11831-026-10662-z",
         "date": "2026-06-06",
+        "issueYear": 2026,
         "volume": "33",
         "issue": "9",
         "pages": "12849-12894",
@@ -1938,7 +1942,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1134-3060",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Integrating large language models with epidemiological data for antigenic drift monitoring and influenza A/B forecasting",
@@ -1953,6 +1957,7 @@
         "type": "Journal article",
         "doi": "10.1007/s12652-026-05080-9",
         "date": "2026-04-30",
+        "issueYear": 2026,
         "volume": "17",
         "issue": "3",
         "pages": "911-933",
@@ -1960,7 +1965,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1868-5137",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Deep learning-based optimization for predicting and enhancing compressive strength of high-performance concrete",
@@ -1973,6 +1978,7 @@
         "type": "Journal article",
         "doi": "10.1007/s13198-026-03170-7",
         "date": "2026-02-27",
+        "issueYear": 2026,
         "volume": "17",
         "issue": "11",
         "pages": "3272-3305",
@@ -1980,7 +1986,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "0975-6809",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predictive Modelling of Flexural Strength in Recycled Aggregate-Based Concrete: A Comprehensive Approach with Machine Learning and Global Sensitivity Analysis",
@@ -1995,6 +2001,7 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-024-01502-w",
         "date": "2024-06-14",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "",
@@ -2002,7 +2009,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Stacked Ensemble Intelligence for Predicting Compressive Strength of CDW-Incorporated Sustainable Concrete",
@@ -2017,6 +2024,7 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-025-02098-5",
         "date": "2025-12-24",
+        "issueYear": 2026,
         "volume": "50",
         "issue": "5",
         "pages": "5379-5407",
@@ -2024,7 +2032,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Interpretable SHAP-Weighted Stacked Ensemble for Joint Prediction of Ultrasonic Pulse Velocity and Rebound Number in SCM-Modified Concrete",
@@ -2041,14 +2049,15 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-025-02109-5",
         "date": "2026-01-21",
-        "volume": "",
-        "issue": "",
-        "pages": "",
+        "issueYear": 2026,
+        "volume": "50",
+        "issue": "6",
+        "pages": "5817-5843",
         "articleNumber": "",
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Advances in Machine Learning for Predicting Compressive Strength of High-Performance Concrete: A Review",
@@ -2061,6 +2070,7 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-026-02188-y",
         "date": "2026-05-28",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "",
@@ -2068,7 +2078,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Leakage-Safe and Interpretable Multi-view Stacked Learning Framework for Compressive Strength Prediction of Glass-Powder Concrete",
@@ -2085,6 +2095,7 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-026-02219-8",
         "date": "2026-07-15",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "",
@@ -2092,7 +2103,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Hybrid Machine Learning Framework for Reliable Strength Prediction of Glass Powder-Blended Sustainable Concrete",
@@ -2110,6 +2121,7 @@
         "type": "Journal article",
         "doi": "10.1007/s40996-026-02239-4",
         "date": "2026-08-17",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "",
@@ -2117,7 +2129,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2228-6160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Hybrid assessment of concrete with recycled aggregate using experiment and machine learning techniques for structural performance optimization",
@@ -2134,6 +2146,7 @@
         "type": "Journal article",
         "doi": "10.1007/s41062-025-02290-6",
         "date": "2025-09-22",
+        "issueYear": 2025,
         "volume": "10",
         "issue": "10",
         "pages": "",
@@ -2141,7 +2154,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2364-4176",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Ensemble machine learning models for predicting concrete compressive strength incorporating various sand types",
@@ -2157,6 +2170,7 @@
         "type": "Journal article",
         "doi": "10.1007/s41939-025-00812-4",
         "date": "2025-03-14",
+        "issueYear": 2025,
         "volume": "8",
         "issue": "4",
         "pages": "",
@@ -2164,7 +2178,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2520-8160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "An enhanced weighted ensemble approach for predicting concrete compressive strength",
@@ -2179,6 +2193,7 @@
         "type": "Journal article",
         "doi": "10.1007/s41939-025-00920-1",
         "date": "2025-05-28",
+        "issueYear": 2025,
         "volume": "8",
         "issue": "7",
         "pages": "",
@@ -2186,7 +2201,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2520-8160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Physics-guided deep ensemble and inverse design for sustainable concrete",
@@ -2204,6 +2219,7 @@
         "type": "Journal article",
         "doi": "10.1007/s41939-025-01154-x",
         "date": "2026-01-18",
+        "issueYear": 2026,
         "volume": "9",
         "issue": "1",
         "pages": "",
@@ -2211,7 +2227,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2520-8160",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Enhancing prediction accuracy of workability and compressive strength of high-performance concrete through extended dataset and improved machine learning models",
@@ -2225,6 +2241,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00768-1",
         "date": "2023-06-27",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "1",
         "pages": "197-218",
@@ -2232,7 +2249,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Enhancing chloride concentration prediction in marine concrete using conjugate gradient-optimized backpropagation neural network",
@@ -2246,6 +2263,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00801-3",
         "date": "2023-07-20",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "1",
         "pages": "637-656",
@@ -2253,7 +2271,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predictive modelling of surface chloride concentration in marine concrete structures: a comparative analysis of machine learning approaches",
@@ -2269,6 +2287,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00854-4",
         "date": "2023-08-05",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "2",
         "pages": "1443-1465",
@@ -2276,7 +2295,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Prognosis of flow of fly ash and blast furnace slag-based concrete: leveraging advanced machine learning algorithms",
@@ -2293,6 +2312,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00922-9",
         "date": "2023-11-08",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "3",
         "pages": "2483-2497",
@@ -2300,7 +2320,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Machine learning-based prediction of concrete strength properties with coconut shell as partial aggregate replacement: A sustainable approach in construction engineering",
@@ -2314,6 +2334,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00957-y",
         "date": "2023-12-29",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "3",
         "pages": "2979-2992",
@@ -2321,7 +2342,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Machine learning-based prediction of concrete strengths with coconut shell as partial coarse aggregate replacement: a comprehensive analysis and sensitivity study",
@@ -2335,6 +2356,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00971-0",
         "date": "2024-01-23",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "4",
         "pages": "3183-3200",
@@ -2342,7 +2364,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Influence of machine learning approaches for partial replacement of cement content through waste in construction sector",
@@ -2359,6 +2381,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00972-z",
         "date": "2024-01-24",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "4",
         "pages": "3201-3213",
@@ -2366,7 +2389,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predictive modeling of shear strength in fiber-reinforced cementitious matrix-strengthened RC beams using machine learning",
@@ -2380,6 +2403,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-023-00976-9",
         "date": "2024-02-05",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "4",
         "pages": "3251-3261",
@@ -2387,7 +2411,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predicting compressive strength of concrete with iron waste: a BPNN approach",
@@ -2403,6 +2427,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-024-01130-9",
         "date": "2024-07-31",
+        "issueYear": 2024,
         "volume": "25",
         "issue": "7",
         "pages": "5571-5579",
@@ -2410,7 +2435,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Integrated deep learning and Bayesian optimization approach for enhanced prediction of high-performance concrete strength",
@@ -2425,6 +2450,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01313-y",
         "date": "2025-03-17",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "6",
         "pages": "2371-2390",
@@ -2432,7 +2458,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Hybrid machine learning modelling and feature interpretation of load-carrying capacity of PVC tube-confined concrete columns",
@@ -2445,6 +2471,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01350-7",
         "date": "2025-05-08",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "7",
         "pages": "2887-2914",
@@ -2452,7 +2479,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "GA–PSO–optimised dual-path attention network for predicting strength of nano/micro-modified alkali-activated concrete",
@@ -2469,6 +2496,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01425-5",
         "date": "2025-07-13",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "10",
         "pages": "4287-4302",
@@ -2476,7 +2504,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Interpretable GA-PSO-optimised deep learning for multi-objective geopolymer concrete strength prediction",
@@ -2491,6 +2519,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01450-4",
         "date": "2025-07-23",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "11",
         "pages": "4679-4706",
@@ -2498,7 +2527,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Weighted-ensemble machine learning for simultaneous non-destructive prediction of rebound number and ultrasonic pulse velocity in concrete",
@@ -2515,6 +2544,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01455-z",
         "date": "2025-07-30",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "11",
         "pages": "4775-4796",
@@ -2522,7 +2552,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Eco-strengthNet: a multi-objective, explainable ensemble and GUI for sustainable concrete optimisation",
@@ -2537,6 +2567,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-025-01475-9",
         "date": "2025-07-31",
+        "issueYear": 2025,
         "volume": "26",
         "issue": "12",
         "pages": "5115-5137",
@@ -2544,7 +2575,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Reliable strength prediction and mix optimization of self-compacting concrete using physics-constrained boosting and conformal intervals",
@@ -2557,6 +2588,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-026-01650-6",
         "date": "2026-02-26",
+        "issueYear": 2026,
         "volume": "27",
         "issue": "6",
         "pages": "2927-2965",
@@ -2564,7 +2596,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Bayesian-optimized explainable machine learning framework for predicting reinforced concrete beam ultimate load-carrying capacity",
@@ -2580,6 +2612,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-026-01692-w",
         "date": "2026-05-04",
+        "issueYear": 2026,
         "volume": "27",
         "issue": "8",
         "pages": "3747-3773",
@@ -2587,7 +2620,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Mechanics-aware machine learning for axial-capacity prediction of circular and rectangular concrete-filled steel tubular columns",
@@ -2605,6 +2638,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-026-01733-4",
         "date": "2026-06-25",
+        "issueYear": 2026,
         "volume": "27",
         "issue": "9",
         "pages": "4527-4558",
@@ -2612,7 +2646,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Risk-aware surrogate-assisted multi-objective design optimization of profiled steel-concrete composite slabs",
@@ -2626,6 +2660,7 @@
         "type": "Journal article",
         "doi": "10.1007/s42107-026-01757-w",
         "date": "2026-07-30",
+        "issueYear": 2026,
         "volume": "27",
         "issue": "10",
         "pages": "5057-5080",
@@ -2633,7 +2668,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "1563-0854",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "An ANN-based approach for estimating load capacity and strain in FRP confined concrete columns",
@@ -2649,6 +2684,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.eij.2025.100738",
         "date": "2025-09",
+        "issueYear": 2025,
         "volume": "31",
         "issue": "",
         "pages": "100738",
@@ -2656,7 +2692,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "1110-8665",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "An ensemble approach to improve BPNN model precision for predicting compressive strength of high-performance concrete",
@@ -2670,6 +2706,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.istruc.2022.09.046",
         "date": "2022-11",
+        "issueYear": 2022,
         "volume": "45",
         "issue": "",
         "pages": "500-508",
@@ -2677,7 +2714,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "2352-0124",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Shear capacity prediction for FRCM-strengthened RC beams using Hybrid ReLU-Activated BPNN model",
@@ -2693,6 +2730,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.istruc.2023.105432",
         "date": "2023-12",
+        "issueYear": 2023,
         "volume": "58",
         "issue": "",
         "pages": "105432",
@@ -2700,7 +2738,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "2352-0124",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Efficient compressive strength prediction of concrete incorporating recycled coarse aggregate using Newton’s boosted backpropagation neural network (NB-BPNN)",
@@ -2716,6 +2754,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.istruc.2023.105559",
         "date": "2023-12",
+        "issueYear": 2023,
         "volume": "58",
         "issue": "",
         "pages": "105559",
@@ -2723,7 +2762,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "2352-0124",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Enhancing load capacity prediction of column using eReLU-activated BPNN model",
@@ -2739,6 +2778,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.istruc.2023.105600",
         "date": "2023-12",
+        "issueYear": 2023,
         "volume": "58",
         "issue": "",
         "pages": "105600",
@@ -2746,7 +2786,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "2352-0124",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Utilization of numerical and machine learning to predict the monotonic compressive response of square double-skin tubular columns (SDSTC)",
@@ -2761,6 +2801,7 @@
         "type": "Journal article",
         "doi": "10.1016/j.istruc.2025.108206",
         "date": "2025-02",
+        "issueYear": 2025,
         "volume": "72",
         "issue": "",
         "pages": "108206",
@@ -2768,7 +2809,7 @@
         "publisher": "Elsevier BV",
         "isbn": "",
         "issn": "2352-0124",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Compressive behavior of elliptical concrete-filled steel tubular short columns using numerical investigation and machine learning techniques",
@@ -2788,6 +2829,7 @@
         "type": "Journal article",
         "doi": "10.1038/s41598-024-77396-5",
         "date": "2024-11-06",
+        "issueYear": 2024,
         "volume": "14",
         "issue": "1",
         "pages": "",
@@ -2795,7 +2837,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2045-2322",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Optimizing sustainable blended concrete mixes using deep learning and multi-objective optimization",
@@ -2810,6 +2852,7 @@
         "type": "Journal article",
         "doi": "10.1038/s41598-025-00943-1",
         "date": "2025-05-10",
+        "issueYear": 2025,
         "volume": "15",
         "issue": "1",
         "pages": "",
@@ -2817,7 +2860,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2045-2322",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Physics-guided monotone stacking for reliable prediction of pile load–settlement curves using SPT–$$\\sigma '$$ profiles and geometry",
@@ -2832,6 +2875,7 @@
         "type": "Journal article",
         "doi": "10.1038/s41598-026-58184-9",
         "date": "2026-07-07",
+        "issueYear": 2026,
         "volume": "16",
         "issue": "1",
         "pages": "",
@@ -2839,7 +2883,7 @@
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2045-2322",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Explainable and uncertainty-calibrated stacked ensemble for predicting compressive strength of blended cementitious concrete",
@@ -2857,14 +2901,15 @@
         "type": "Journal article",
         "doi": "10.1038/s41598-026-71534-x",
         "date": "2026-10-07",
-        "volume": "",
-        "issue": "",
+        "issueYear": 2026,
+        "volume": "16",
+        "issue": "1",
         "pages": "",
-        "articleNumber": "",
+        "articleNumber": "38098",
         "publisher": "Springer Science and Business Media LLC",
         "isbn": "",
         "issn": "2045-2322",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Parametric investigation of coconut shells as partial replacement of coarse aggregates in sustainable concrete",
@@ -2884,6 +2929,7 @@
         "type": "Journal article",
         "doi": "10.1051/e3sconf/202343001180",
         "date": "2023-10-06",
+        "issueYear": 2023,
         "volume": "430",
         "issue": "",
         "pages": "01180",
@@ -2891,7 +2937,7 @@
         "publisher": "EDP Sciences",
         "isbn": "",
         "issn": "2267-1242",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Physics-Aware Interpretable Machine Learning for Rapid Seismic Damage Screening and Fragility Curve Estimation Using Post-Earthquake Building Survey Data",
@@ -2905,6 +2951,7 @@
         "type": "Journal article",
         "doi": "10.1080/13632469.2026.2698828",
         "date": "2026-07-06",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "1-35",
@@ -2912,7 +2959,7 @@
         "publisher": "Informa UK Limited",
         "isbn": "",
         "issn": "1363-2469",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "AI based predictive modelling for compressive strength of metakaolin-based geopolymer concrete incorporated with Nano Titanium",
@@ -2928,6 +2975,7 @@
         "type": "Journal article",
         "doi": "10.1080/24705314.2025.2503027",
         "date": "2025-05-28",
+        "issueYear": 2025,
         "volume": "10",
         "issue": "3",
         "pages": "",
@@ -2935,7 +2983,7 @@
         "publisher": "Informa UK Limited",
         "isbn": "",
         "issn": "2470-5314",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Prediction of concrete properties using machine learning algorithm",
@@ -2949,6 +2997,7 @@
         "type": "Journal article",
         "doi": "10.1088/1742-6596/2273/1/012016",
         "date": "2022-05-01",
+        "issueYear": 2022,
         "volume": "2273",
         "issue": "1",
         "pages": "012016",
@@ -2956,7 +3005,7 @@
         "publisher": "IOP Publishing",
         "isbn": "",
         "issn": "1742-6588",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predictive Modeling of Shear Capacity for FRCM-Strengthened RC Beams using MLP Neural Networks and Global Sensitivity Analysis for Sustainable Construction",
@@ -2974,6 +3023,7 @@
         "type": "Conference paper",
         "doi": "10.1109/bitcon63716.2024.10985715",
         "date": "2024-12-07",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -2981,7 +3031,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Enhancing Workability Prediction of Concrete Using Ensemble Machine Learning Models",
@@ -2994,6 +3044,7 @@
         "type": "Conference paper",
         "doi": "10.1109/icaect68478.2026.11426063",
         "date": "2026-01-08",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "1-4",
@@ -3001,7 +3052,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Data-Driven Prediction of Compressive Strength in High-Performance Concrete",
@@ -3014,6 +3065,7 @@
         "type": "Conference paper",
         "doi": "10.1109/icasst68917.2026.11484515",
         "date": "2026-02-05",
+        "issueYear": 2026,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -3021,7 +3073,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Prediction of Flexural Strength for Coconut Shell Embedded Concrete using Machine Learning Technique",
@@ -3038,6 +3090,7 @@
         "type": "Conference paper",
         "doi": "10.1109/icccnt61001.2024.10724458",
         "date": "2024-06-24",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -3045,7 +3098,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predicting Concrete Flow Using Advanced Machine Learning Techniques: Insights and Applications",
@@ -3062,6 +3115,7 @@
         "type": "Conference paper",
         "doi": "10.1109/icccnt61001.2024.10725851",
         "date": "2024-06-24",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -3069,7 +3123,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "ANN-Based Scalable Video Encoding Method for Crime Surveillance-Intelligence of Things Applications",
@@ -3086,6 +3140,7 @@
         "type": "Conference paper",
         "doi": "10.1109/icdsns58469.2023.10245873",
         "date": "2023-07-28",
+        "issueYear": 2023,
         "volume": "",
         "issue": "",
         "pages": "1-7",
@@ -3093,7 +3148,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Predictive Modeling of Compressive Strength in Coconut Shell-Embedded Concrete Using Ensemble Regression Models",
@@ -3112,6 +3167,7 @@
         "type": "Conference paper",
         "doi": "10.1109/iciics63763.2024.10860255",
         "date": "2024-11-22",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -3119,7 +3175,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Enhancing Concrete Properties Through the Integration of Recycled Coarse Aggregate: A Machine Learning Approach for Sustainable Construction",
@@ -3134,6 +3190,7 @@
         "type": "Conference paper",
         "doi": "10.1109/iciptm59628.2024.10563490",
         "date": "2024-02-21",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-5",
@@ -3141,7 +3198,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Deep Learning Projections for High-Performance Concrete Strength Forecasting",
@@ -3156,6 +3213,7 @@
         "type": "Conference paper",
         "doi": "10.1109/iciptm59628.2024.10563896",
         "date": "2024-02-21",
+        "issueYear": 2024,
         "volume": "",
         "issue": "",
         "pages": "1-4",
@@ -3163,7 +3221,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Learning Smarter, Not Harder: A Unified Strategy for Efficient Representation Learning with Limited Labels",
@@ -3178,6 +3236,7 @@
         "type": "Conference paper",
         "doi": "10.1109/mrie66930.2025.11156318",
         "date": "2025-07-30",
+        "issueYear": 2025,
         "volume": "",
         "issue": "",
         "pages": "309-313",
@@ -3185,7 +3244,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Deep Learning and Optimization Techniques for Sentiment-Driven Stock Market Prediction Using Transformer Models",
@@ -3199,6 +3258,7 @@
         "type": "Conference paper",
         "doi": "10.1109/mrie66930.2025.11156446",
         "date": "2025-07-30",
+        "issueYear": 2025,
         "volume": "",
         "issue": "",
         "pages": "433-438",
@@ -3206,7 +3266,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Time-Series Forecasting of Energy Consumption Using LSTM Networks for Optimized Microgrid Management",
@@ -3220,6 +3280,7 @@
         "type": "Conference paper",
         "doi": "10.1109/setcom64758.2025.10932629",
         "date": "2025-02-21",
+        "issueYear": 2025,
         "volume": "",
         "issue": "",
         "pages": "1-6",
@@ -3227,7 +3288,7 @@
         "publisher": "IEEE",
         "isbn": "",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Mitigating V-folding resonance shifts in flexible patch antennas through ground plane resizing",
@@ -3244,6 +3305,7 @@
         "type": "Book chapter",
         "doi": "10.1201/9781003593034-83",
         "date": "2025-08-29",
+        "issueYear": 2025,
         "volume": "",
         "issue": "",
         "pages": "527-531",
@@ -3251,7 +3313,7 @@
         "publisher": "CRC Press",
         "isbn": "9781003593034",
         "issn": "",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "Investigation of Heat Transfer and Flow Characteristics in Solar Air Heaters with a Spherical Turbulator Using Machine Learning Models",
@@ -3269,6 +3331,7 @@
         "type": "Journal article",
         "doi": "10.24425/ather.2026.158677",
         "date": "2026-07-24",
+        "issueYear": 2026,
         "volume": "47",
         "issue": "2",
         "pages": "99-118",
@@ -3276,7 +3339,7 @@
         "publisher": "Polish Academy of Sciences Chancellery",
         "isbn": "",
         "issn": "2083-6023",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       },
       {
         "title": "The Future of Digital Marketing",
@@ -3292,6 +3355,7 @@
         "type": "Book chapter",
         "doi": "10.4018/978-1-6684-9324-3.ch011",
         "date": "2023-11-17",
+        "issueYear": 2023,
         "volume": "",
         "issue": "",
         "pages": "249-274",
@@ -3299,13 +3363,13 @@
         "publisher": "IGI Global",
         "isbn": "9781668493243",
         "issn": "2327-5502",
-        "lookupDate": "2026-11-03"
+        "lookupDate": "2026-12-18"
       }
     ]
   },
   "Crossref author search": {
-    "checked": "2026-12-17",
-    "lastAttempt": "2026-12-17",
+    "checked": "2026-12-18",
+    "lastAttempt": "2026-12-18",
     "status": "ok",
     "items": [
       {
