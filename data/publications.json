@@ -1,24 +1,24 @@
 {
   "updated": "2026-12-18",
-  "lastCrossrefSync": "2026-12-18",
-  "lastOrcidSync": "2026-12-18",
-  "lastAuthorSearchSync": "2026-12-18",
+  "lastCrossrefSync": "2026-12-19",
+  "lastOrcidSync": "2026-12-19",
+  "lastAuthorSearchSync": "2026-12-19",
   "sourceStatus": {
     "ORCID": {
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-19",
+      "lastSuccess": "2026-12-19",
       "status": "ok",
       "records": 80
     },
     "Crossref": {
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-19",
+      "lastSuccess": "2026-12-19",
       "status": "ok",
       "records": 15
     },
     "Crossref author search": {
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-19",
+      "lastSuccess": "2026-12-19",
       "status": "ok",
       "records": 59
     }
