@@ -4,21 +4,21 @@
     "profileId": "uZzLU8IAAAAJ",
     "url": "https://scholar.google.com/citations?user=uZzLU8IAAAAJ&hl=en",
     "name": "Dr. Rupesh Kumar Tipu",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "source": "Google Scholar public profile",
     "all": {
-      "citations": 1284,
+      "citations": 1286,
       "hIndex": 24,
       "i10Index": 31
     },
     "recent": {
       "since": 2021,
-      "citations": 1277,
+      "citations": 1279,
       "hIndex": 24,
       "i10Index": 31
     },
-    "lastAttempt": "2026-12-21T09:01:50Z",
-    "lastSuccess": "2026-12-21T09:01:50Z",
+    "lastAttempt": "2026-12-22T09:01:52Z",
+    "lastSuccess": "2026-12-22T09:01:52Z",
     "status": "ok",
     "error": null
   },
