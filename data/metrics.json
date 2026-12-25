@@ -17,10 +17,10 @@
       "hIndex": 24,
       "i10Index": 31
     },
-    "lastAttempt": "2026-12-24T08:56:46Z",
+    "lastAttempt": "2026-12-25T09:06:32Z",
     "lastSuccess": "2026-12-22T09:01:52Z",
     "status": "unavailable",
-    "error": "Google Scholar requires an interactive access check."
+    "error": "Google Scholar returned HTTP 403."
   },
   "scopus": {
     "documents": 76,
