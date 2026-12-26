@@ -4,23 +4,23 @@
     "profileId": "uZzLU8IAAAAJ",
     "url": "https://scholar.google.com/citations?user=uZzLU8IAAAAJ&hl=en",
     "name": "Dr. Rupesh Kumar Tipu",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-26",
     "source": "Google Scholar public profile",
     "all": {
-      "citations": 1286,
+      "citations": 1297,
       "hIndex": 24,
       "i10Index": 31
     },
     "recent": {
       "since": 2021,
-      "citations": 1279,
+      "citations": 1290,
       "hIndex": 24,
       "i10Index": 31
     },
-    "lastAttempt": "2026-12-25T09:06:32Z",
-    "lastSuccess": "2026-12-22T09:01:52Z",
-    "status": "unavailable",
-    "error": "Google Scholar returned HTTP 403."
+    "lastAttempt": "2026-12-26T08:44:45Z",
+    "lastSuccess": "2026-12-26T08:44:45Z",
+    "status": "ok",
+    "error": null
   },
   "scopus": {
     "documents": 76,
